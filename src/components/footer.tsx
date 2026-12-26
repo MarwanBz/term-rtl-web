@@ -2,7 +2,7 @@ import { repo } from '@/lib/links'
 
 export function Footer() {
   return (
-    <footer className="bg-hero-deep text-hero-foreground">
+    <footer className="border-t">
       <div className="wrap flex flex-wrap gap-x-7 py-6">
         <a href={`${repo}/issues`} className="py-2">
           Report a problem
