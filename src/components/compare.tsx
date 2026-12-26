@@ -68,7 +68,7 @@ export function Compare() {
       </div>
       {shots.map((shot) => (
         <figure key={shot.side} className={shot.side}>
-          <figcaption className="mb-2 font-bold">{shot.label}</figcaption>
+          <figcaption className="mb-2 font-medium">{shot.label}</figcaption>
           <div className="frame">
             <a href={shot.src}>
               <img src={shot.src} width={1520} height={1096} alt={shot.alt} />
@@ -87,8 +87,8 @@ export function Compare() {
       />
       <div className="handle" aria-hidden="true">
         <svg viewBox="0 0 48 48">
-          <circle cx="24" cy="24" r="24" fill="var(--primary)" />
-          <path d="m18 16-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="var(--primary-foreground)" strokeWidth="3.5" />
+          <circle cx="24" cy="24" r="24" fill="var(--brand)" />
+          <path d="m18 16-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="var(--foreground)" strokeWidth="3.5" />
         </svg>
       </div>
     </div>
