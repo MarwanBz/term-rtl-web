@@ -17,14 +17,15 @@
 }
 
 :root {
-  --background: #fff;
-  --foreground: #0a0a0a;
-  --muted: #f5f5f5;
-  --muted-foreground: #525252;
-  --primary: #0a0a0a;
-  --primary-foreground: #fff;
-  --border: #e5e5e5;
-  --ring: #0a0a0a;
+  color-scheme: dark;
+  --background: #000;
+  --foreground: #fafafa;
+  --muted: #171717;
+  --muted-foreground: #a3a3a3;
+  --primary: #fafafa;
+  --primary-foreground: #000;
+  --border: #2e2e2e;
+  --ring: #fafafa;
   /* The only color. It marks the divider and underlines links. */
   --brand: #d97757;
 }
