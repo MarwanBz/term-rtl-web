@@ -31,11 +31,11 @@ const rows: { name: string; text: ReactNode }[] = [
 export function Details() {
   return (
     <section className="wrap py-16 md:py-24">
-      <h2 className="text-3xl font-bold tracking-[-0.015em] md:text-4xl">Before you install</h2>
+      <h2 className="text-3xl font-semibold tracking-[-0.025em] md:text-4xl">Before you install</h2>
       <dl className="mt-6 md:mt-8">
         {rows.map((row) => (
           <div key={row.name} className="grid gap-1 border-b py-4 last:border-b-0 md:grid-cols-[12rem_1fr]">
-            <dt className="font-bold">{row.name}</dt>
+            <dt className="font-medium">{row.name}</dt>
             <dd className="max-w-[42rem] text-muted-foreground">{row.text}</dd>
           </div>
         ))}
