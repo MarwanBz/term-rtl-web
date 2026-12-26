@@ -4,13 +4,13 @@ import type { ComponentProps } from 'react'
 import { cn } from '@/lib/utils'
 
 const buttonVariants = cva(
-  'inline-flex h-11 shrink-0 cursor-pointer items-center justify-center rounded-lg px-5 text-base font-bold whitespace-nowrap transition-colors',
+  'inline-flex h-11 shrink-0 cursor-pointer items-center justify-center rounded-lg px-4 text-[0.9375rem] font-medium whitespace-nowrap transition-colors',
   {
     variants: {
       variant: {
-        default: 'bg-primary text-primary-foreground hover:bg-primary-hover',
+        default: 'bg-primary text-primary-foreground hover:bg-primary/85',
         outline:
-          'border-2 border-current text-hero-foreground hover:bg-hero-deep aria-pressed:border-hero-foreground aria-pressed:bg-hero-foreground aria-pressed:text-hero',
+          'border bg-background text-foreground hover:bg-muted aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground',
       },
     },
     defaultVariants: { variant: 'default' },
