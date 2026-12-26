@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:is(.dark *));
+
 @theme inline {
   --font-sans: system-ui, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -9,7 +11,11 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-destructive: var(--destructive);
   --color-border: var(--border);
+  --color-input: var(--input);
   --color-ring: var(--ring);
   --color-brand: var(--brand);
   --radius-md: 8px;
@@ -24,7 +30,11 @@
   --muted-foreground: #a3a3a3;
   --primary: #fafafa;
   --primary-foreground: #000;
+  --secondary: #262626;
+  --secondary-foreground: #fafafa;
+  --destructive: #f87171;
   --border: #2e2e2e;
+  --input: #2e2e2e;
   --ring: #fafafa;
   /* The only color. It marks the divider and underlines links. */
   --brand: #d97757;
@@ -39,6 +49,9 @@
   }
   a {
     @apply underline decoration-brand decoration-2 underline-offset-4 hover:decoration-foreground;
+  }
+  button:not(:disabled) {
+    @apply cursor-pointer;
   }
   :focus-visible {
     @apply outline-2 outline-offset-3 outline-ring;
