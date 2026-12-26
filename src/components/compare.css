@@ -1,0 +1,123 @@
+/* Both captures share one geometry: 1520x1096, with the window at 112,76 and 1296x872 big. */
+.compare {
+  display: grid;
+  gap: 1.5rem;
+}
+.compare .ends,
+.compare input,
+.compare .handle {
+  display: none;
+}
+.compare .frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #282c34;
+}
+.compare .frame a {
+  position: absolute;
+  inset: 0;
+}
+.compare .frame img {
+  height: auto;
+  max-width: none;
+}
+
+/* Phones: zoom in on the Arabic, the left of one capture and the right of the other. */
+@media (width < 760px) {
+  .compare .frame {
+    aspect-ratio: 730 / 280;
+  }
+  .compare img {
+    width: 208.22%;
+  }
+  .compare .before img {
+    transform: translate(-7.5%, -30.2%);
+  }
+  .compare .after img {
+    transform: translate(-44.2%, -30.2%);
+  }
+}
+
+/* Wider screens: lay one capture on the other and wipe between them. */
+@media (width >= 760px) {
+  .compare {
+    --ends: 56px;
+    position: relative;
+    display: block;
+  }
+  .compare .ends {
+    display: flex;
+    justify-content: space-between;
+    height: var(--ends);
+  }
+  .compare figcaption {
+    display: none;
+  }
+  .compare .frame {
+    aspect-ratio: 1296 / 872;
+    border-radius: 2.4% / 3.6%;
+  }
+  .compare img {
+    width: 117.284%;
+    transform: translate(-7.3684%, -6.9343%);
+  }
+  /* The slider covers the links, so keep Tab off them too. */
+  .compare .frame a {
+    visibility: hidden;
+  }
+  .compare .frame img {
+    visibility: visible;
+  }
+  .compare .after {
+    position: absolute;
+    inset: var(--ends) 0 0;
+    clip-path: inset(0 0 0 var(--at));
+  }
+  .compare input {
+    position: absolute;
+    inset: var(--ends) 0 0;
+    display: block;
+    width: 100%;
+    height: calc(100% - var(--ends));
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .compare .handle {
+    position: absolute;
+    inset-block: var(--ends) 0;
+    left: var(--at);
+    display: block;
+    width: 4px;
+    margin-left: -2px;
+    background: var(--primary);
+    pointer-events: none;
+  }
+  .compare .handle svg {
+    position: absolute;
+    top: 74%;
+    left: 50%;
+    width: 48px;
+    height: 48px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+  }
+  .compare input:focus-visible + .handle svg {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+  .compare.glide .after {
+    transition: clip-path 0.7s cubic-bezier(0.65, 0, 0.2, 1);
+  }
+  .compare.glide .handle {
+    transition: left 0.7s cubic-bezier(0.65, 0, 0.2, 1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .compare.glide .after,
+  .compare.glide .handle {
+    transition: none;
+  }
+}
