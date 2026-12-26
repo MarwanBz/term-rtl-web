@@ -27,7 +27,10 @@ export function CopyCommand({ command }: { command: string }) {
       <pre className="min-w-0 flex-1 px-4 py-4 font-mono text-sm/6 wrap-anywhere whitespace-pre-wrap">
         <code ref={code}>{command}</code>
       </pre>
-      <Button onClick={copy} className="h-12 min-w-28 rounded-none -outline-offset-6 focus-visible:outline-primary-foreground sm:h-auto">
+      <Button
+        onClick={copy}
+        className="h-12 min-w-28 rounded-none border-0 px-4 text-[0.9375rem] focus-visible:ring-brand focus-visible:ring-inset sm:h-auto"
+      >
         {labels[status]}
       </Button>
       <span role="status" className="sr-only">
