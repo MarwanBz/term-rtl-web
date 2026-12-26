@@ -61,7 +61,13 @@ export function Compare() {
     <div ref={root} className={cn('compare', glide && 'glide')} style={{ '--at': `${at}%` } as CSSProperties}>
       <div className="ends">
         {shots.map((shot) => (
-          <Button key={shot.side} variant="outline" aria-pressed={at === shot.at} onClick={() => show(shot.at, true)}>
+          <Button
+            key={shot.side}
+            variant={at === shot.at ? 'default' : 'outline'}
+            className="h-11 px-4 text-[0.9375rem] dark:not-aria-pressed:not-hover:bg-transparent"
+            aria-pressed={at === shot.at}
+            onClick={() => show(shot.at, true)}
+          >
             {shot.label}
           </Button>
         ))}
