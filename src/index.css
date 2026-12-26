@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Avenir Next", Avenir, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-hero: var(--hero);
+  --color-hero-deep: var(--hero-deep);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-hero-muted: var(--hero-muted);
+  --radius-md: 8px;
+  --radius-lg: 10px;
+}
+
+:root {
+  --background: #fff;
+  --foreground: #151c36;
+  --muted-foreground: #46506f;
+  --primary: #f2c14e;
+  --primary-hover: #ffd673;
+  --primary-foreground: #151c36;
+  --border: #c9d2ea;
+  --ring: #1d3c9e;
+  --hero: #1d3c9e;
+  --hero-deep: #12276b;
+  --hero-foreground: #fff;
+  --hero-muted: #dfe6fb;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background font-sans text-[1.0625rem]/7 font-medium text-foreground antialiased;
+  }
+  a {
+    @apply underline underline-offset-4;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-3 outline-ring;
+  }
+  /* On the blue areas the ring turns gold, so it stays visible. */
+  .bg-hero,
+  .bg-hero-deep {
+    --ring: var(--primary);
+  }
+}
+
+@utility wrap {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
