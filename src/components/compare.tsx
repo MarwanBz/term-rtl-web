@@ -88,7 +88,7 @@ export function Compare() {
       <div className="handle" aria-hidden="true">
         <svg viewBox="0 0 48 48">
           <circle cx="24" cy="24" r="24" fill="var(--brand)" />
-          <path d="m18 16-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="var(--foreground)" strokeWidth="3.5" />
+          <path d="m18 16-8 8 8 8m12-16 8 8-8 8" fill="none" stroke="var(--background)" strokeWidth="3.5" />
         </svg>
       </div>
     </div>
