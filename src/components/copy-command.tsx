@@ -23,7 +23,7 @@ export function CopyCommand({ command }: { command: string }) {
   }
 
   return (
-    <div className="flex flex-col overflow-hidden rounded-lg bg-hero-deep sm:flex-row">
+    <div className="flex flex-col overflow-hidden rounded-lg border bg-muted sm:flex-row">
       <pre className="min-w-0 flex-1 px-4 py-4 font-mono text-sm/6 wrap-anywhere whitespace-pre-wrap">
         <code ref={code}>{command}</code>
       </pre>
