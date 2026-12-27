@@ -1,6 +1,6 @@
 # rtlwrap-web
 
-The landing page for [rtlwrap](https://github.com/MarwanBz/rtlwrap). Vite, React, Tailwind and shadcn/ui.
+The landing page for [rtlwrap](https://github.com/MarwanBz/rtlwrap). Live at [rtlwrap.bazstudio.dev](https://rtlwrap.bazstudio.dev). Vite, React, Tailwind and shadcn/ui.
 
 ```sh
 pnpm install
