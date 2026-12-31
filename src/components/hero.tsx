@@ -5,7 +5,7 @@ export function Hero() {
   return (
     <>
       <header className="wrap flex items-center justify-between py-4">
-        <span className="text-lg font-semibold">rtlwrap</span>
+        <span className="text-lg font-semibold">term-rtl</span>
         <a href={repo} className="py-2">
           GitHub
         </a>

@@ -1,6 +1,6 @@
-# rtlwrap-web
+# term-rtl-web
 
-The landing page for [rtlwrap](https://github.com/MarwanBz/rtlwrap). Live at [rtlwrap.bazstudio.dev](https://rtlwrap.bazstudio.dev). Vite, React, Tailwind and shadcn/ui.
+The landing page for [term-rtl](https://github.com/MarwanBz/term-rtl). Live at [term-rtl.bazstudio.dev](https://term-rtl.bazstudio.dev). Vite, React, Tailwind and shadcn/ui.
 
 ```sh
 pnpm install
@@ -17,4 +17,4 @@ pnpm build && cf deploy ./dist
 
 The name and address are in `cloudflare.config.ts`.
 
-The screenshots in `src/assets` are real captures from the rtlwrap repo. `compare.css` lines them up by their exact size, so replace them only as a matching pair.
+The screenshots in `src/assets` are real captures from the term-rtl repo. `compare.css` lines them up by their exact size, so replace them only as a matching pair.

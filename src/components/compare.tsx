@@ -12,14 +12,14 @@ const shots = [
     at: 100,
     label: 'Before',
     src: before,
-    alt: 'Claude Code without rtlwrap. The Arabic runs backwards and its letters are broken apart.',
+    alt: 'Claude Code without term-rtl. The Arabic runs backwards and its letters are broken apart.',
   },
   {
     side: 'after',
     at: 0,
-    label: 'With rtlwrap',
+    label: 'With term-rtl',
     src: after,
-    alt: 'The same reply with rtlwrap. The Arabic is joined, in the right order and aligned to the right.',
+    alt: 'The same reply with term-rtl. The Arabic is joined, in the right order and aligned to the right.',
   },
 ]
 
@@ -88,8 +88,8 @@ export function Compare() {
         max={100}
         value={at}
         onChange={(event) => show(event.target.valueAsNumber, false)}
-        aria-label="Compare before and with rtlwrap"
-        aria-valuetext={`${100 - at}% of the window shown with rtlwrap`}
+        aria-label="Compare before and with term-rtl"
+        aria-valuetext={`${100 - at}% of the window shown with term-rtl`}
       />
       <div className="handle" aria-hidden="true">
         <svg viewBox="0 0 48 48">

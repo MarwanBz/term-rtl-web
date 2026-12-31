@@ -22,7 +22,7 @@ const rows: { name: string; text: ReactNode }[] = [
     name: 'Remove it',
     text: (
       <>
-        Run <code className="font-mono text-[0.95em]">rtlwrap uninstall</code>
+        Run <code className="font-mono text-[0.95em]">term-rtl uninstall</code>
       </>
     ),
   },
