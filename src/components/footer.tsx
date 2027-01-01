@@ -10,6 +10,9 @@ export function Footer() {
         <a href={`${repo}/blob/main/LICENSE`} className="py-2">
           MIT license
         </a>
+        <a href="https://bazstudio.dev/" className="py-2">
+          Made by Baz Studio
+        </a>
       </div>
     </footer>
   )
